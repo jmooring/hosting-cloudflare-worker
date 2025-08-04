@@ -1,0 +1,17 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "@babel/cli": "^8.1.4",
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "postcss-cli": "^12.0.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "name": "hosting-cloudflare-worker",
+  "private": true,
+  "version": "0.1.0"
+}
